@@ -1,0 +1,22 @@
+# Compiled Lisp files
+*.fasl
+*.dx64fsl
+*.dx32fsl
+*.lx64fsl
+*.lx32fsl
+*.fas
+*.lib
+*.o
+
+# Advent of Code puzzle inputs (personal, not to be shared)
+input.txt
+
+# Emacs
+*~
+\#*\#
+.\#*
+.projectile
+.dir-locals-2.el
+
+# OS
+.DS_Store
